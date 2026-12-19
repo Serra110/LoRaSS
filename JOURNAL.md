@@ -141,8 +141,12 @@ I finished the pcb, started to go search for parts and then I ended up changing 
 
 I started by reading the reason for denial, it took too much time to understand what i was supposed to do, and when i googled the weird named, i found out in my bom there was a car sensor? then i bugged a lot and asked the slack ai in half-life-help and after some discussion I understood that i jued needed to change the PE4259 for the 2 weird sensors that I put, then I fixed that and also added the other component missing
 
-![2026-11-18-170458_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/ac9f353a0f0d91ae67da977fa41cb620b5f6c614e87d0211914651c76d95abd1.png)
+![2026-12-19-182703_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/0253a14adb3b6008c7a46f4fa33e4d8ef6a9b0cefca1e263ee3a85226a3ce94d.png)
 
-![2026-11-18-175231_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/be0d4544111d7a6b74a98d93bf7a08f72a467ae2892a2d89fa1e3625b8ba6b94.png)
+![2026-12-19-182656_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/4b6ab7d6b8c6424a0c542c3f39d9854e1b3048279131b1209f29e58c5ca1116f.png)
 
-![2026-11-18-175236_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/bc57e82f84ba6381a89bac3e7228c6a2fcab867b53db93f470df1dfbeeabca22.png)
+![2026-12-19-180759_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/59ed6c6a31517239ba2960e193a77f25d8093eab6d876bc3960ec6fa790cb7cd.png)
+
+![2026-12-19-175928_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/9e0e0b3c0fd9133c9c17b98906b1a41669a57ba1f3cafdf0fb092806e9caae29.png)
+
+![2026-12-19-173138_hyprshot](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/d2b17c6b7d7165d5321e2ace4dcf5d51c8bd4077408d315b70f84d44637f65d5.png)
