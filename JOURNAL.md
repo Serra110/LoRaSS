@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/ozvexha3rsowbamnvoq9hgfr)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> a safety system that uses LoRa to communicate between them, can just send files and comunicate too
+> a safety system that uses LoRa to communicate between thedevices, can write and send text. It also inclued a light and a buzzer to visually show the communications
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@
 
 **1.3h**
 
-I started by creating the kicad and the github repo, then I added the pi pico and the LoRa module and connected all the power symbols to the pi pico and connected the LoRa module to all power symbols as well and labels too
+I started by creating the kicad and the github repo, then I added the pi pico and the LoRa module and connected all the power symbols to the pi pico and connected the LoRa module to all power symbols as well and labels too 
 
 ![Screenshot_20261104_175106](https://halflife.hackclub-assets.com/sessions/cZUNd9aER83eZhzV1EsdQoeb1e4f3pZl/9e265e5092c72d0f8ab4aab28cd7493da3287fddb3aa944e739586aacb2d3e73.png)
 
