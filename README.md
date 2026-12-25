@@ -24,24 +24,9 @@ The board includes 5 push buttons (4 for message input/selection and 1 for send/
 | Display | **SSD1306 OLED (128x64, I2C)** | Shows message/status UI. Connected to RP2040 I2C0 (`SDA=GPIO8`, `SCL=GPIO9`). |
 | User I/O | **5x tactile buttons, LED, buzzer** | Buttons for input/send; LED/buzzer for feedback. |
 
-## Pin map (RP2040 GPIO)
-
-| Function | GPIO |
-|---|---:|
-| SX1262 SCK / MOSI / MISO | GPIO18 / GPIO19 / GPIO20 (SPI0) |
-| SX1262 NSS | GPIO17 |
-| SX1262 DIO1 | GPIO16 |
-| SX1262 BUSY | GPIO21 |
-| SX1262 NRST | GPIO22 |
-| SX1262 DIO2 | to PE4259 RF switch (not a Pico GPIO) |
-| OLED SDA / SCL | GPIO8 / GPIO9 |
-| Buzzer | GPIO0 |
-| LED | GPIO1 |
-| SW1 / SW2 / SW3 / SW4 / SW5 (send) | GPIO2 / GPIO3 / GPIO4 / GPIO5 / GPIO6 |
-
 ## Hardware design
 
-The PCB integrates the Pico, SX1262 RF section (SX1262 + 32 MHz crystal + 0900FM15K0039E balun/filter + PE4259 RF switch + matching passives), SSD1306 OLED, 5 buttons, buzzer, and LED.
+The PCB integrates the Pico, SX1262 RF section (SX1262 + 32 MHz crystal + 0900FM15K0039E balun/filter + PE4259 RF switch + matching passives) (whatever this lingo means), SSD1306 OLED, 5 buttons, buzzer, and LED.
 
 ### 3D Model
 
@@ -53,13 +38,11 @@ The PCB integrates the Pico, SX1262 RF section (SX1262 + 32 MHz crystal + 0900FM
 
 ## Firmware
 
-Firmware is provided in [`LoRa-SS.ino`](./LoRa-SS.ino) (Arduino-Pico / Earle Philhower core + RadioLib).
+Firmware is provided in [`LoRa-SS.ino`](./LoRa-SS.ino).
 
 It is a **basic LoRa transmit template** that:
-- initializes the SX1262 with the correct LoRaSS pin map,
-- enables `DIO2` as RF switch control (`PE4259`),
-- transmits a simple "hello" packet periodically over LoRa (868 MHz example).
-
+- initializes the SX1262 with the correct LoRaSS pin map
+- transmits a simple "hello" packet periodically over LoRa.
 
 ## BOM
 
