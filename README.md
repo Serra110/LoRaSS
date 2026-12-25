@@ -1,16 +1,16 @@
 # LoRaSS
 
-LoRaSS is a custom LoRa messaging board designed to exchange short messages over radio between two (or more) devices. It uses a Raspberry Pi Pico (RP2040) as the controller and a Semtech SX1262 sub-GHz LoRa transceiver for wireless communication.
+LoRaSS is a custom LoRa  board designed to exchange short messages over radio between two (or more) devices. It uses rasp pi pico, my fav board and a SX1262 LoRa transceiver for wireless communication.
 
-The board includes 5 push buttons (4 for message input/selection and 1 for send/action), an SSD1306 OLED display to preview and read messages, an LED, and a buzzer for visual/audio feedback when messages are received.
+The board includes 5 push buttons (4 for message input/selection and 1 for send/action), an SSD1306 OLED display to preview and read messages, an LED, and a buzzer for visual/audio when stuff come and go
 
 ## How it works
 
-1. The **RP2040 (Raspberry Pi Pico)** runs the firmware and handles button input, display updates, and message logic.
+1. The **Rasp pi pico** runs the firmware and handles button input, display updates, and message logic.
 2. Messages are composed using the 4 input buttons and sent with the 5th button.
-3. The **SX1262** transmits/receives LoRa packets over the 868/915 MHz band (configured in firmware; adjust for your region).
-4. The **OLED (SSD1306, I2C)** shows outgoing/received messages and status.
-5. The **LED and buzzer** provide feedback when a message is received/sent.
+3. The **SX1262** transmits/receives LoRa packets over the 868/915 MHz band (configured in firmware, even tho i believe hardware is made for 868 so idk if 915 works.
+4. The **OLED** shows outgoing/received messages and status.
+5. The **LED and buzzer** provide feedback when a message is received/sent
 
 ## ICs / main components and what they do
 
