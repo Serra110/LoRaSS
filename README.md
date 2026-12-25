@@ -60,21 +60,13 @@ It is a **basic LoRa transmit template** that:
 - enables `DIO2` as RF switch control (`PE4259`),
 - transmits a simple "hello" packet periodically over LoRa (868 MHz example).
 
-You can extend it with the OLED UI, button message composition, and RX handling.
-
-### Build (Arduino IDE)
-1. Install **Raspberry Pi Pico/RP2040** board support (Earle Philhower).
-2. Install **RadioLib** library (and Adafruit SSD1306/GFX if you add display code).
-3. Select a Raspberry Pi Pico board, open `LoRa-SS.ino`, compile and upload.
 
 ## BOM
 
-See [`BOM.csv`](./BOM.csv). Before ordering, confirm the antenna/connector choice, passive package values, and RF layout/fabrication constraints for your revision.
+See [`BOM.csv`](./BOM.csv).
 
-## Notes / status
-
-- This was my first project with an RF/antenna section and SMD components.
-- Verify RF layout/impedance, DRC/ERC, and component footprints before manufacturing.
+- This was my first project with an RF/antenna section and SMD components
+- Verify RF stuff since im not pro
 
 ## License / files
 
