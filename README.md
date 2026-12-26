@@ -48,7 +48,35 @@ It is a **basic LoRa transmit template** that:
 
 ## BOM
 
-See [`BOM.csv`](./BOM.csv).
+| Item | Qty | Refs | Price (approx) | Link |
+|---|---:|---|---:|---|
+| PCB | 1 |  | $7.98 | https://jlcpcb.com/ |
+| Raspberry Pi Pico (SC0915) | 1 | A1 | $4.00 | [Mouser](https://pt.mouser.com/en/ProductDetail/Raspberry-Pi/SC0915?qs=T%252BzbugeAwjgnLi4azxXVFA%3D%3D) |
+| SSD1306 OLED 0.96" 128x64 I2C | 1 | Brd1 | $5.50 | [Mouser](https://pt.mouser.com/en/ProductDetail/Seeed-Studio/104020248?qs=Wj%2FVkw3K%252BMBl7QXsbz26sw%3D%3D) |
+| Buzzer 12x9.5mm | 1 | BZ1 | $0.54 | [Mouser](https://pt.mouser.com/en/ProductDetail/Same-Sky/CPT-1206-3TH-T?qs=yc9RBI4tIAKYHH28DxdKQw%3D%3D) |
+| SX1262IMLTRT (LoRa transceiver) | 1 | U1 | $9.10 | [DigiKey](https://www.digikey.pt/en/products/detail/semtech-corporation/SX1262IMLTRT/8564372) |
+| 0900FM15K0039E balun/filter | 1 | FL1 | $0.60 | [DigiKey](https://www.digikey.pt/pt/products/detail/johanson-technology-inc/0900FM15K0039001E/16639329) |
+| PE4259-63 RF switch (SOT-363) | 1 | U5 | $1.60 | [Micros](https://www.micros.com.pl/en/product/uipe4259,58317.html) |
+| 32MHz crystal (3225 4-pin) | 1 | Y1 | $0.73 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/CX3225GB25000D0HPQCC?qs=k8ubvZJoN9AIqTA9LWnhNw%3D%3D) |
+| Antenna 868/915MHz (compatible with 1x01 2.54mm) | 1 | AE1 | TBD | TBD (choose antenna) |
+| LED 5mm | 1 | D1 | $0.10 | [Mouser](https://pt.mouser.com/en/ProductDetail/Kingbright/WP7113ID?qs=58VeF%2FJ4L5Z8G7mKQmZ3yQ%3D%3D) |
+| Tactile push button 6x6mm | 5 | SW1-SW5 | $1.50 | [Mouser](https://pt.mouser.com/en/ProductDetail/TE-Connectivity-Alcoswitch/2506469-1?qs=CoAU%2FpHVZXyDh6lTbTwIUg%3D%3D) |
+| 100nF capacitor (0402 SMD) | 2 | C2,C3 | $0.20 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/530L104KT16?qs=QpmGXVUTftFdepSw2gpy%2FA%3D%3D) |
+| 100nF capacitor (THT disc 5mm) | 2 | C10,C12 | $0.20 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/530L104KT16?qs=QpmGXVUTftFdepSw2gpy%2FA%3D%3D) |
+| 10uF capacitor (THT radial 5mm) | 2 | C11,C13 | $0.40 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/KGM21FS61E106KU?qs=Jm2GQyTW%2FbjGoYDWF3ZwEw%3D%3D) |
+| 470nF capacitor (0402) | 1 | C1 | $0.32 | [Mouser](https://pt.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL10B474KA8NNWC?qs=X6jEic%2FHinDV1hmC7asCig%3D%3D) |
+| 47nF capacitor (0402) | 1 | C9 | $0.42 | [Mouser](https://pt.mouser.com/en/ProductDetail/TDK/CEU3E2X7R1H473M080AE?qs=xLDY6iXSiQaAymqHkImCEA%3D%3D) |
+| 47pF capacitor (0402) | 1 | C8 | $0.52 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/KGM15ACG1H470FM?qs=Jm2GQyTW%2FbgIyNs%2FioScQA%3D%3D) |
+| 39pF capacitor (0402) | 1 | C4 | $0.60 | [Mouser](https://pt.mouser.com/en/ProductDetail/Vishay-Vitramon/VJ0603A390JXBAC?qs=sA3qAAQcQeHq1deNQJSkbg%3D%3D) |
+| 3.3pF capacitor (0402 NP0) | 2 | C5,C6 | $0.78 | [Mouser](https://pt.mouser.com/en/ProductDetail/Murata-Electronics/GCQ0335C1H3R3CB01D?qs=HoCaDK9Nz5c23Sa4x957xg%3D%3D) |
+| 1nF capacitor (0402) | 1 | C7 | $1.32 | [Mouser](https://pt.mouser.com/en/ProductDetail/Vishay-BC-Components/K102J15C0GF53H5G?qs=DPoM0jnrROVTxjmlWxnrvw%3D%3D) |
+| 15uH inductor (0402) | 1 | L1 | $0.32 | [Mouser](https://pt.mouser.com/en/ProductDetail/TAIYO-YUDEN/LBC2518T150M?qs=I6KAKw0tg2xiHSKulBekew%3D%3D) |
+| 9.1nH inductor (0402) | 1 | L2 | $0.29 | [Mouser](https://pt.mouser.com/en/ProductDetail/Murata-Electronics/LQG15HS9N1J02D?qs=QzBtWTOodeXkN7vN7fM4oA%3D%3D) |
+| 47nH inductor (0402) | 1 | L3 | $0.31 | [Mouser](https://pt.mouser.com/en/ProductDetail/Murata-Electronics/LQG15HS47NJ02D?qs=QzBtWTOodeXyq%2F0kq1Z5%2Bw%3D%3D) |
+| 100 ohm resistor (0402) | 1 | R1 | $0.24 | [Mouser](https://pt.mouser.com/en/ProductDetail/Kamaya/RMC1-20-101JPA?qs=%252B6g0mu59x7KcBRt8%2FQXzrw%3D%3D) |
+| 220 ohm resistor (THT) | 1 | R2 | $0.30 | [Mouser](https://pt.mouser.com/en/ProductDetail/Kamaya/RMC20K221FTP?qs=mAH9sUMRCtvxEbl2XnaHKQ%3D%3D) |
+
+Full CSV: [`BOM.csv`](./BOM.csv).
 
 - This was my first project with an RF/antenna section and SMD components
 - Verify RF stuff since im not pro
