@@ -30,11 +30,13 @@ The PCB integrates the Pico, SX1262 RF section (SX1262 + 32 MHz crystal + 0900FM
 
 ### 3D Model
 
-![3D model of the LoRaSS PCB](assets/3d-model.png)
+<img width="1597" height="1291" alt="image" src="https://github.com/user-attachments/assets/4b4925be-e42e-4e2b-b8ff-831d89195034" />
+no art since no time :(
 
 ### Schematic
 
-![LoRaSS schematic](assets/schematic.png)
+<img width="761" height="548" alt="image" src="https://github.com/user-attachments/assets/f8dabead-31e0-4d5a-a2a3-375503c2493b" />
+
 
 ## Firmware
 
