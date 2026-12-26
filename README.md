@@ -58,7 +58,7 @@ It is a **basic LoRa transmit template** that:
 | 0900FM15K0039E balun/filter | 1 | FL1 | $0.60 | [DigiKey](https://www.digikey.pt/pt/products/detail/johanson-technology-inc/0900FM15K0039001E/16639329) |
 | PE4259-63 RF switch (SOT-363) | 1 | U5 | $1.60 | [Micros](https://www.micros.com.pl/en/product/uipe4259,58317.html) |
 | 32MHz crystal (3225 4-pin) | 1 | Y1 | $0.73 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/CX3225GB25000D0HPQCC?qs=k8ubvZJoN9AIqTA9LWnhNw%3D%3D) |
-| Antenna 868/915MHz (compatible with 1x01 2.54mm) | 1 | AE1 | TBD | TBD (choose antenna) |
+| Antenna 868/915MHz (compatible with 1x01 2.54mm) | 1 | AE1 | TBD | cable (choose antenna) |
 | LED 5mm | 1 | D1 | $0.10 | [Mouser](https://pt.mouser.com/en/ProductDetail/Kingbright/WP7113ID?qs=58VeF%2FJ4L5Z8G7mKQmZ3yQ%3D%3D) |
 | Tactile push button 6x6mm | 5 | SW1-SW5 | $1.50 | [Mouser](https://pt.mouser.com/en/ProductDetail/TE-Connectivity-Alcoswitch/2506469-1?qs=CoAU%2FpHVZXyDh6lTbTwIUg%3D%3D) |
 | 100nF capacitor (0402 SMD) | 2 | C2,C3 | $0.20 | [Mouser](https://pt.mouser.com/en/ProductDetail/KYOCERA-AVX/530L104KT16?qs=QpmGXVUTftFdepSw2gpy%2FA%3D%3D) |
