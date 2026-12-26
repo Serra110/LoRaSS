@@ -78,9 +78,12 @@ It is a **basic LoRa transmit template** that:
 
 Full CSV: [`BOM.csv`](./BOM.csv).
 
+
 - This was my first project with an RF/antenna section and SMD components
 - Verify RF stuff since im not pro
 
 ## License / files
 
 KiCad source files are in [`LoRa/`](./LoRa/). Production files are in [`LoRa/production/`](./LoRa/production/).
+## Note
+somehow claude code is contributor,i dont have neither use claude, i used opencode to ship the project that was in another folder to here, since i didnt have time and i was dealing with the README, big pickle model decided to larp as claude sonnet 5.2 and said that he was claude...
